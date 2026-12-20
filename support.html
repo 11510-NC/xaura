@@ -43,7 +43,7 @@
 <details><summary>Web streams stop working on my phone's hotspot with Tailscale on</summary>
 <p>In the Tailscale app, turn off <strong>Use Tailscale DNS</strong>. Your computer stays reachable by its 100.x.y.z address, and web streams find their sites again.</p></details>
 <details><summary>Too many wrong PINs</summary>
-<p>After 5 wrong PINs in an hour from one address, or 20 in a day from everywhere, the server takes no PIN for a while; its page says until when. Paired devices still connect. <strong>Make a New PIN</strong> opens it again at once. If a device is lost, remove it on the server and make a new PIN.</p></details>
+<p>After 5 wrong PINs in an hour, that address has to wait. After 20 in a day from everywhere, the server takes no PIN for a while, and its page says until when. Paired devices still connect. <strong>Make a New PIN</strong> opens it again at once. If a device is lost, remove it on the server and make a new PIN.</p></details>
 <details><summary>Smaller sizes don't show up</summary>
 <p>They need FFmpeg, which comes inside xAura Server for Mac. The server's page says whether it works and which encoder it uses. The original file is never changed.</p></details>
 <details><summary>Posters and titles</summary>
@@ -51,7 +51,7 @@
 
 <h3>Playback</h3>
 <details><summary>AirPlay plays sound but no picture</summary>
-<p>xAura's own player draws the picture on the device, so AirPlay and Bluetooth get the sound. For video on an AirPlay screen, turn on <strong>AirPlay video with Apple's player</strong> in Settings; it works for files Apple's player can open, without xAura's subtitles and picture settings. With an Apple TV, xAura on the TV itself plays everything.</p></details>
+<p>xAura's own player draws the picture on the device, so AirPlay and Bluetooth get the sound. For video on an AirPlay screen, tap the <strong>AirPlay video</strong> button in the player. It appears for files Apple's player can open; xAura's subtitles and picture settings are off there. With an Apple TV, xAura on the TV itself plays everything.</p></details>
 <details><summary>A stream keeps buffering</summary>
 <p>Pick a lower <strong>Preferred stream quality</strong> in Settings &gt; Network, or ask your server for a smaller size. xAura reconnects by itself when the network comes back.</p></details>
 </main>
