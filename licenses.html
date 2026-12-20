@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Open-source licences and credits for xAura and xAura Server.">
+<title>xAura licences and credits</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+<h1><a href="index.html">xAura</a></h1>
+<p>Your own videos, music and photos on iPhone, iPad and Apple TV.</p>
+<nav><a href="index.html">Home</a><a href="support.html">Help</a><a href="privacy.html">Privacy</a><a href="licenses.html" aria-current="page">Licences</a></nav>
+</div></header>
+<main>
+<h2>Licences and credits</h2>
+<p>xAura and xAura Server are made by David Nicolas. They stand on the work of others, credited here.</p>
+
+<div class="card">
+<h3>Design: &ldquo;VLC Redesign&rdquo; by Juxtopposed</h3>
+<p>xAura's design is its own, rebuilt for xAura, but it started out from the &ldquo;VLC Redesign&rdquo; concept by Juxtopposed, with thanks. That design is shared under the <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 licence (CC BY 4.0)</a>. Original: <a href="https://www.figma.com/community/file/1691465999134370980/vlc-redesign">figma.com/community/file/1691465999134370980/vlc-redesign</a>. Changes were made. xAura uses no VideoLAN logo; VLC and the cone are trademarks of VideoLAN, and xAura is not made or endorsed by VideoLAN or by the designer.</p>
+</div>
+
+<div class="card">
+<h3>Playback engine: VLCKit (MobileVLCKit and TVVLCKit) 3.7.3</h3>
+<p>Video and sound on iPhone, iPad and Apple TV are played by VideoLAN's libVLC through VLCKit, under the <a href="https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html">GNU Lesser General Public License 2.1 or later</a>. It ships as a separate dynamic framework, and the full licence text is in the app (Settings &gt; About; on Apple TV, &ldquo;VLC engine licence&rdquo;). On request we provide an unencrypted copy of the app, so you can swap the framework for a changed VLCKit and re-sign it for your own device.</p>
+<p>The App Store licence does not limit your rights under the LGPL for VLCKit and FFmpeg: you may modify xAura for your own use and reverse-engineer it to debug such changes.</p>
+<p>Source: the exact source of the version we ship (VLCKit at commit 319ed2c0, VLC at 79128878, the library source archives, our changes and the build script) is mirrored here: <a href="https://github.com/11510-NC/xaura/releases/tag/engine-source-2026-12-19">download the VLCKit source</a>. Upstream: <a href="https://code.videolan.org/videolan/VLCKit">code.videolan.org/videolan/VLCKit</a> and <a href="https://www.videolan.org/vlc/download-sources.html">videolan.org</a>. xAura builds the engine itself from that source and changed it on 19 December 2026: the parts of VLC under the GNU General Public License are left out (Yadif deinterlacing, rotation by any angle, two sound mixers, libzvbi and a few unused modules). On request we will send the exact source code of that version, for at least three years: write to <a href="mailto:xaura597@gmail.com">xaura597@gmail.com</a>.</p>
+<p>This software uses code of <a href="https://ffmpeg.org/">FFmpeg</a> licensed under the LGPLv2.1, and its source can be downloaded <a href="https://github.com/11510-NC/xaura/releases/tag/engine-source-2026-12-19">here</a>. This software is based in part on the work of the Independent JPEG Group. Portions of this software are copyright &copy; The FreeType Project (www.freetype.org). All rights reserved.</p>
+<p>The engine also contains these libraries, each under its own licence; their full notices are in <a href="acknowledgements.txt">acknowledgements.txt</a> and in the app: zlib, libpng, FreeType, HarfBuzz, FriBidi, libass, FFmpeg, LAME, libgsm, OpenJPEG, dav1d, libaom, libvpx, libogg, libvorbis, libtheora, libFLAC, Opus, Speex, libshout, mpg123, TwoLAME, libmodplug, libmysofa, libspatialaudio, soxr, libebur128, libebml, libmatroska, LIVE555, libdvbpsi, TagLib, libxml2, Protocol Buffers, libplacebo, libupnp, libdsm, Libtasn1, libsmb2, libnfs, libssh2, Libgcrypt, Libgpg-error and libarchive (iPhone and iPad only).</p>
+<p class="muted">The Apple Watch app, the App Clip and CarPlay video use Apple's own player and contain no VLC code.</p>
+</div>
+
+<div class="card">
+<h3>FFmpeg 9.1 (xAura Server)</h3>
+<p>xAura Server makes smaller sizes and reads file details with <a href="https://ffmpeg.org/">FFmpeg</a>, under the <a href="https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html">GNU LGPL 2.1 or later</a>. It is an LGPL-only build (no GPL parts, networking off) and ships as separate programs (<code>ffmpeg</code>, <code>ffprobe</code>) that xAura Server runs on their own. The licence and the configure options are inside the app, in <code>Contents/Resources/FFmpeg licence</code>.</p>
+<p>This software uses code of FFmpeg licensed under the LGPLv2.1, and its source can be downloaded here. Source: the FFmpeg 9.1 source from ffmpeg.org, the small patch we applied (it removes three GPL-headed files) and the build script <code>build-ffmpeg-mac.sh</code>: <a href="https://github.com/11510-NC/xaura/releases/tag/ffmpeg-mac-9.1-source">download the source, patch and script</a>.</p>
+</div>
+
+<div class="card">
+<h3>Go standard library (xAura Server)</h3>
+<p>xAura Server is written in Go and contains the Go standard library, &copy; The Go Authors, under the <a href="https://go.dev/LICENSE">BSD 3-Clause licence</a>. The licence text is inside the app.</p>
+</div>
+
+<div class="card">
+<h3>Inter typeface</h3>
+<p>Inter, by The Inter Project Authors, under the <a href="https://openfontlicense.org/">SIL Open Font License 1.1</a>. The licence text ships with the font in the app.</p>
+</div>
+</main>
+<footer><div class="wrap">&copy; 2026 David Nicolas. xAura is said &ldquo;Aura&rdquo;. Questions: <a href="mailto:xaura597@gmail.com">xaura597@gmail.com</a>.<br>
+Apple, iPhone, iPad, Apple TV, Apple Watch, CarPlay and Mac are trademarks of Apple Inc. VLC is a trademark of VideoLAN. xAura is not made or endorsed by VideoLAN.</div></footer>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Help with xAura and xAura Server: pairing, away from home, Tailscale, formats.">
+<title>xAura help</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+<h1><a href="index.html">xAura</a></h1>
+<p>Your own videos, music and photos on iPhone, iPad and Apple TV.</p>
+<nav><a href="index.html">Home</a><a href="support.html" aria-current="page">Help</a><a href="privacy.html">Privacy</a><a href="licenses.html">Licences</a></nav>
+</div></header>
+<main>
+<h2>Help</h2>
+<p>Can't find your answer? Write to <a href="mailto:xaura597@gmail.com">xaura597@gmail.com</a>. Say which device and which version (Settings &gt; About).</p>
+
+<h3>Getting started</h3>
+<details><summary>How do I add my own videos?</summary>
+<p>On iPhone and iPad, use <strong>Open from Files</strong>, open a file in xAura from another app, or copy files into Files &gt; On My iPhone (or On My iPad) &gt; xAura (on a Mac, through Finder with the phone connected). Or share folders from your Mac with xAura Server.</p></details>
+<details><summary>Which formats play?</summary>
+<p>Most of them: MKV, MP4, MOV, M4V, AVI, TS, FLAC, MP3, AAC, WAV and more, with embedded or separate subtitle files. Streams: HLS, DASH, http(s), RTSP, RTMP and UDP. On iPhone and iPad you can also type smb:// and ftp:// links; Apple TV can browse SMB, FTP, SFTP and NFS shares.</p></details>
+<details><summary>Where are the TV channels?</summary>
+<p>xAura comes with no channels. On the TV tab, add an M3U list you are allowed to use, as a file or a link. On Apple TV, use <strong>Send to TV</strong> to send a list from your phone or computer.</p></details>
+
+<h3>xAura Server and pairing</h3>
+<details><summary>How do I pair a device with my Mac?</summary>
+<ol>
+<li>Open xAura Server on the Mac (its icon is in the menu bar) and press <strong>Share a Folder&hellip;</strong> to share at least one folder.</li>
+<li>Press <strong>Pair a Device</strong>. A code and a picture appear for 5 minutes.</li>
+<li>In xAura, choose <strong>Browse &gt; Pair a Computer</strong> (or <strong>Settings &gt; Computers &gt; Pair Another Computer</strong>) and scan the picture, or type the code. On Apple TV, type the code, or send it from your phone with Send to TV.</li>
+</ol>
+<p>Both need to be on the same network the first time. If the Mac isn't found, check that xAura may use the local network (iPhone Settings &gt; Privacy &amp; Security &gt; Local Network).</p></details>
+<details><summary>Can I watch away from home?</summary>
+<p>Yes, in two ways:</p>
+<ul>
+<li><strong>A VPN such as Tailscale</strong> (easiest): put the Mac and your device on the same Tailscale network, turn on <strong>Allow devices over a VPN such as Tailscale</strong> in xAura Server, and use the Mac's Tailscale address (100.x.y.z) when pairing.</li>
+<li><strong>PIN and your own address</strong>: turn on <strong>Allow connections from the internet</strong>, forward the port the page shows to your Mac in your router, and enter your outside address or a dynamic DNS (DDNS) name under <strong>Outside address</strong>. A new device signs in once with the address, the port and the PIN. Some internet providers share one address between homes; then only a VPN works.</li>
+</ul></details>
+<details><summary>Web streams stop working on my phone's hotspot with Tailscale on</summary>
+<p>In the Tailscale app, turn off <strong>Use Tailscale DNS</strong>. Your computer stays reachable by its 100.x.y.z address, and web streams find their sites again.</p></details>
+<details><summary>Too many wrong PINs</summary>
+<p>After 5 wrong PINs in an hour from one address, or 20 in a day from everywhere, the server takes no PIN for a while; its page says until when. Paired devices still connect. <strong>Make a New PIN</strong> opens it again at once. If a device is lost, remove it on the server and make a new PIN.</p></details>
+<details><summary>Smaller sizes don't show up</summary>
+<p>They need FFmpeg, which comes inside xAura Server for Mac. The server's page says whether it works and which encoder it uses. The original file is never changed.</p></details>
+<details><summary>Posters and titles</summary>
+<p>xAura looks up nothing online. Posters come from your folders: put <code>poster.jpg</code> (or <code>film-name.jpg</code>, <code>season01-poster.jpg</code>) beside the video. Titles, stars and descriptions you give in the app are kept on your computer.</p></details>
+
+<h3>Playback</h3>
+<details><summary>AirPlay plays sound but no picture</summary>
+<p>xAura's own player draws the picture on the device, so AirPlay and Bluetooth get the sound. For video on an AirPlay screen, turn on <strong>AirPlay video with Apple's player</strong> in Settings; it works for files Apple's player can open, without xAura's subtitles and picture settings. With an Apple TV, xAura on the TV itself plays everything.</p></details>
+<details><summary>A stream keeps buffering</summary>
+<p>Pick a lower <strong>Preferred stream quality</strong> in Settings &gt; Network, or ask your server for a smaller size. xAura reconnects by itself when the network comes back.</p></details>
+</main>
+<footer><div class="wrap">&copy; 2026 David Nicolas. xAura is said &ldquo;Aura&rdquo;. Questions: <a href="mailto:xaura597@gmail.com">xaura597@gmail.com</a>.<br>
+Apple, iPhone, iPad, Apple TV, Apple Watch, CarPlay and Mac are trademarks of Apple Inc. VLC is a trademark of VideoLAN. xAura is not made or endorsed by VideoLAN.</div></footer>
+</body>
+</html>
